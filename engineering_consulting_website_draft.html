@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klaczek Consulting Inc.</title>
+  <style>
+    :root {
+      --black: #0b0b0d;
+      --charcoal: #1a1c20;
+      --graphite: #2b2e34;
+      --steel: #8f969e;
+      --silver: #cfd4db;
+      --accent: #d0d5dd;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--black); color: var(--silver); }
+
+    header { background: linear-gradient(to right, #000000, #1f1f23); padding: 28px 50px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #2f2f35; }
+    header h1 { margin: 0; font-size: 22px; letter-spacing: .5px; color: var(--silver); }
+    nav a { color: var(--silver); margin-left: 20px; text-decoration: none; font-size: 14px; transition: .2s ease; }
+    nav a:hover { color: white; }
+
+    .hero {
+      position: relative;
+      padding: 130px 50px 110px 50px;
+      overflow: hidden;
+      background: radial-gradient(circle at top right, rgba(180,180,180,0.09), transparent 60%), linear-gradient(to bottom, #111216, #0b0b0d 70%);
+      border-bottom: 1px solid #2b2e34;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .25;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Newtons_cradle_animation_book_2.gif/640px-Newtons_cradle_animation_book_2.gif');
+      background-size: cover;
+      background-position: center;
+      mix-blend: lighten;
+      filter: grayscale(1) contrast(1.1);
+    }
+
+    .hero-content { position: relative; max-width: 900px; }
+    .hero h2 { margin: 0 0 12px 0; font-size: 42px; color: white; }
+    .hero p { font-size: 18px; line-height: 1.6; max-width: 780px; color: var(--silver); }
+
+    .cta-btn { margin-top: 30px; padding: 14px 30px; border-radius: 6px; border: 1px solid #9ca1aa; background: transparent; color: var(--silver); cursor: pointer; font-weight: bold; letter-spacing: .5px; }
+    .cta-btn:hover { background: #cfd4db; color: #111216; }
+
+    section { padding: 80px 50px; max-width: 1150px; margin: auto; }
+    h2.section-title { color: white; margin-bottom: 20px; }
+
+    .card-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+    .card { background: linear-gradient(to bottom right, #131419, #0b0b0d); border: 1px solid #2b2e34; padding: 28px; border-radius: 12px; box-shadow: 0 20px 50px rgba(0,0,0,.4); }
+    .card h3 { margin-top: 0; color: white; }
+    .card p { color: var(--steel); line-height: 1.6; }
+
+    .about { background: linear-gradient(to bottom right, #131419, #0b0b0d); border: 1px solid #2b2e34; border-radius: 12px; padding: 40px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+
+    .about p { line-height: 1.7; }
+
+    .contact-box { background: linear-gradient(to right, #0c0c0f, #14161b); border: 1px solid #2b2e34; border-radius: 12px; padding: 50px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+    .contact-box a { color: white; text-decoration: none; font-weight: bold; }
+
+    footer { background: #0a0a0c; color: #9ea2aa; text-align: center; padding: 25px; border-top: 1px solid #2b2e34; margin-top: 80px; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Klaczek Consulting Inc.</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Independent Engineering & Techno‑Economic Consultancy</h2>
+    <p>Klaczek Consulting Inc. supports leaders, innovators, and organizations with rigorous techno‑economic assessments, applied engineering expertise, and clear decision support. We help translate complex scientific and engineering challenges into practical, commercially grounded solutions in clean technology, energy systems, and infrastructure.</p>
+    <button class="cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get In Touch</button>
+  </div>
+</section>
+
+<section id="services">
+  <h2 class="section-title">Services</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Techno‑Economic Assessments</h3>
+      <p>Independent evaluations integrating technical performance, cost, uncertainty, and risk to support funding decisions, project feasibility, and investment prioritization across clean technology, hydrogen, CO₂ infrastructure, and emerging energy systems.</p>
+    </div>
+    <div class="card">
+      <h3>Engineering & Technical Advisory</h3>
+      <p>Objective technical guidance informed by 20+ years of applied research leadership in pipeline integrity, structural systems, production operations, hydrogen transport, and emissions‑reduction technologies.</p>
+    </div>
+    <div class="card">
+      <h3>Strategic Project & Research Support</h3>
+      <p>Support for multidisciplinary initiatives including Joint Industry Projects, collaboration frameworks, applied research strategy, and readiness for pilot and field deployment – helping organizations deliver measurable impact.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <h2 class="section-title">About</h2>
+    <p><strong>Founder & Principal Consultant: Wayne Klaczek, P.Eng., MSc, MBA</strong></p>
+    <p>Wayne is passionate about advancing technology and innovation, with expertise in bridging engineering rigor, commercial insight, and practical implementation. He brings two decades of experience leading multidisciplinary teams and complex research programs in areas including clean energy, pipeline integrity, hydrogen, CO₂ infrastructure, oilsands innovation, and alternative energy systems.</p>
+    <p>His background includes senior leadership roles at C‑FER Technologies and experience as an independent reviewer for Emissions Reduction Alberta, performing techno‑economic evaluations guiding multi‑million‑dollar investment decisions. Wayne holds an MBA (Honors) from the Alberta School of Business and an MSc (Honors) in Mechanical Engineering from the University of Alberta.</p>
+    <p>Learn more on <a href="https://www.linkedin.com/in/wayne-klaczek-msc-mba-peng-4a245840/?originalSubdomain=ca" target="_blank" style="color: var(--accent); font-weight:bold;">LinkedIn</a>.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-box">
+    <h2 class="section-title">Contact</h2>
+    <p>Email: <a href="mailto:info@example.com">info@example.com</a></p>
+    <p>Serving clients across Canada</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Klaczek Consulting Inc. — All Rights Reserved
+</footer>
+
+</body>
+</html>
